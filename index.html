@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lenka Dinesh portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for Lenka Dinesh, a commerce graduate seeking investment banking operations roles. A dark gray and black single-page site with a photo, summary, core competencies, trade lifecycle, tools and contact links. Also called a resume site or personal landing page.">
+<meta name="description" content="Lenka Dinesh, Commerce graduate trained in Investment Banking Operations. Reconciliation, derivatives, AML and KYC, trade settlement, fund accounting, corporate actions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: terminal-grade dark gray ledger. Photo-led hero, then ruled sections like a trade blotter. */
+:root{
+  --bg:#0c0d0f;
+  --panel:#15171a;
+  --line:#2a2d32;
+  --text:#e7e8ea;
+  --muted:#9aa0a8;
+  --accent:#c9ced6;
+  --display:"Fraunces",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 var(--body)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:10;background:rgba(12,13,15,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font:500 14px var(--mono);letter-spacing:.06em;text-decoration:none;color:var(--text)}
+.logo span{color:var(--muted)}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.nav a.l{font:400 13px var(--mono);color:var(--muted);text-decoration:none;transition:color .2s}
+.nav a.l:hover{color:var(--text)}
+@media (max-width:640px){.nav ul{gap:14px}.nav a.l{font-size:12px}.nav li:nth-child(3){display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">LD<span>/ops</span></a>
+    <ul>
+      <li><a class="l" href="#about">About</a></li>
+      <li><a class="l" href="#skills">Skills</a></li>
+      <li><a class="l" href="#lifecycle">Lifecycle</a></li>
+      <li><a class="l" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<style>
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.tag{font:400 13px var(--mono);color:var(--muted);letter-spacing:.04em;display:flex;align-items:center;gap:10px;margin:0 0 18px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(201,206,214,.5)}50%{box-shadow:0 0 0 7px rgba(201,206,214,0)}}
+.hero h1{font:600 clamp(40px,7vw,72px)/1.04 var(--display);letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--muted)}
+.role{font:500 18px var(--body);margin:18px 0 0;color:var(--accent)}
+.lead{max-width:58ch;color:var(--muted);margin:16px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 20px;border:1px solid var(--line);border-radius:6px;font:500 14px var(--body);text-decoration:none;background:var(--panel);transition:transform .2s,border-color .2s,background .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+.btn.pri{background:var(--text);color:var(--bg);border-color:var(--text)}
+.btn.pri:hover{background:#fff}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.42s}.d5{animation-delay:.54s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.photo{position:relative;justify-self:center;width:100%;max-width:380px}
+.frame{position:relative;border-radius:14px;overflow:hidden;padding:2px;isolation:isolate;box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+.frame img{position:relative;display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:12px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.frame::before{content:"";position:absolute;inset:-50%;z-index:-1;background:conic-gradient(from 0deg,#23262b,#c9ced6,#23262b 35%,#23262b 60%,#7d848d,#23262b);animation:spin 7s linear infinite}
+.cap{font:400 12px var(--mono);color:var(--muted);margin:12px 0 0;text-align:center}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:32px}.photo{order:-1;max-width:300px;justify-self:start}}
+</style>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="tag rise d1"><span class="dot"></span>Open to Investment Banking Operations roles</p>
+      <h1 class="rise d2">Lenka <em>Dinesh</em></h1>
+      <p class="role rise d3">Commerce graduate · Investment Banking Operations</p>
+      <p class="lead rise d4">Commerce graduate with a strong foundation in financial markets and Investment Banking Operations, backed by professional training in the field. I understand back-office processes, financial operations, trade lifecycle activities and capital market functions, and I care about accuracy, regulatory compliance and efficient operations.</p>
+      <div class="cta rise d5">
+        <a class="btn pri" href="mailto:lenka.dinesh01@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/lenka-dinesh/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/lenkadinesh" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <figure class="photo rise d3" style="margin:0">
+      <div class="frame"><img src="photo.jpg" alt="Portrait of Lenka Dinesh in a black blazer and white shirt" width="1254" height="1254"></div>
+      <figcaption class="cap">Lenka Dinesh</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.ticker{border-bottom:1px solid var(--line);overflow:hidden;background:var(--panel)}
+.track{display:flex;gap:40px;width:max-content;padding:14px 0;animation:slide 32s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.track span{font:400 13px var(--mono);color:var(--muted);white-space:nowrap}
+.track b{color:var(--accent);font-weight:500;margin-right:40px}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-label="Skills">
+  <div class="track">
+    <span>Reconciliation<b> </b>Derivatives<b> </b>AML &amp; KYC<b> </b>Trade Settlement<b> </b>Fund Accounting<b> </b>Asset Management<b> </b>Corporate Actions<b> </b>Financial Analysis<b> </b></span>
+    <span aria-hidden="true">Reconciliation<b> </b>Derivatives<b> </b>AML &amp; KYC<b> </b>Trade Settlement<b> </b>Fund Accounting<b> </b>Asset Management<b> </b>Corporate Actions<b> </b>Financial Analysis<b> </b></span>
+  </div>
+</div>
+
+<style>
+section.s{padding:72px 0;border-bottom:1px solid var(--line)}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:32px}
+.sh .n{font:400 13px var(--mono);color:var(--muted)}
+.sh h2{font:600 clamp(28px,4vw,40px)/1.1 var(--display);letter-spacing:-.01em}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.about p{margin:0;color:var(--muted);max-width:60ch}
+.facts{display:grid;gap:0;border:1px solid var(--line);border-radius:8px;background:var(--panel);overflow:hidden}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts dt{font:400 13px var(--mono);color:var(--muted)}
+.facts dd{margin:0;text-align:right;font-weight:500}
+@media (max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="s" id="about">
+  <div class="wrap">
+    <div class="sh"><span class="n">01</span><h2>About</h2></div>
+    <div class="about">
+      <p>I am a Commerce graduate who trained in Investment Banking Operations. My focus is the work that keeps financial markets running behind the scenes: matching records, settling trades, checking customers and valuing funds. I want to build operational expertise, keep my work accurate and contribute to efficient financial services operations.</p>
+      <dl class="facts" style="margin:0">
+        <div><dt>Education</dt><dd>Commerce graduate</dd></div>
+        <div><dt>Training</dt><dd>Investment Banking Operations</dd></div>
+        <div><dt>Target roles</dt><dd>IB back office operations</dd></div>
+        <div><dt>Tools</dt><dd>Excel, Power BI, Tableau, SQL</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card .k{font:400 12px var(--mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.card h3{font:600 20px/1.25 var(--display);margin:8px 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+</style>
+<section class="s" id="skills">
+  <div class="wrap">
+    <div class="sh"><span class="n">02</span><h2>Key knowledge and competencies</h2></div>
+    <div class="grid">
+      <article class="card"><span class="k">Controls</span><h3>Reconciliation</h3><p>Understanding of trade, cash and position reconciliation processes.</p></article>
+      <article class="card"><span class="k">Products</span><h3>Derivatives</h3><p>Knowledge of futures, options and other financial market instruments.</p></article>
+      <article class="card"><span class="k">Compliance</span><h3>AML &amp; KYC</h3><p>Understanding of regulatory compliance, customer verification and risk monitoring.</p></article>
+      <article class="card"><span class="k">Post-trade</span><h3>Trade Settlement</h3><p>Knowledge of trade processing, settlement cycles and post-trade operations.</p></article>
+      <article class="card"><span class="k">Analysis</span><h3>Financial Analysis</h3><p>Understanding of financial statements and financial performance.</p></article>
+      <article class="card"><span class="k">Funds</span><h3>Fund Accounting &amp; Asset Management</h3><p>Knowledge of fund valuation, NAV and investment portfolio operations.</p></article>
+      <article class="card"><span class="k">Events</span><h3>Corporate Actions</h3><p>Understanding of dividends, stock splits, bonus issues and rights issues.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.flow{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:8px}
+.flow::before{content:"";position:absolute;left:4%;right:4%;top:19px;height:2px;background:var(--line)}
+.flow::after{content:"";position:absolute;left:4%;top:15px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);animation:travel 6s ease-in-out infinite}
+@keyframes travel{0%{left:4%}100%{left:calc(96% - 10px)}}
+.step{position:relative;text-align:left}
+.step .b{width:40px;height:40px;border-radius:50%;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;font:500 13px var(--mono);position:relative;z-index:1}
+.step h3{font:600 16px/1.3 var(--body);margin:14px 0 4px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.note{color:var(--muted);max-width:62ch;margin:0 0 28px}
+@media (max-width:820px){
+  .flow{grid-template-columns:1fr;gap:20px;padding-left:8px}
+  .flow::before{left:27px;right:auto;top:20px;bottom:20px;width:2px;height:auto}
+  .flow::after{display:none}
+  .step{display:grid;grid-template-columns:40px 1fr;gap:4px 16px}
+  .step .b{grid-row:1/3}
+  .step h3{margin:6px 0 0}
+}
+</style>
+<section class="s" id="lifecycle">
+  <div class="wrap">
+    <div class="sh"><span class="n">03</span><h2>The trade lifecycle</h2></div>
+    <p class="note">The path a trade takes through the back office. This is the area my training covers.</p>
+    <div class="flow">
+      <div class="step"><div class="b">01</div><h3>Capture</h3><p>Trade is booked with its terms.</p></div>
+      <div class="step"><div class="b">02</div><h3>Validation</h3><p>Details and client checks.</p></div>
+      <div class="step"><div class="b">03</div><h3>Confirmation</h3><p>Both sides agree the trade.</p></div>
+      <div class="step"><div class="b">04</div><h3>Settlement</h3><p>Cash and securities move.</p></div>
+      <div class="step"><div class="b">05</div><h3>Reconciliation</h3><p>Records match across systems.</p></div>
+      <div class="step"><div class="b">06</div><h3>Reporting</h3><p>Positions, NAV and events.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:12px}
+.chip{padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font:500 14px var(--mono);transition:border-color .2s,transform .2s}
+.chip:hover{border-color:var(--accent);transform:translateY(-2px)}
+.sub{color:var(--muted);margin:0 0 20px}
+</style>
+<section class="s" id="tools">
+  <div class="wrap">
+    <div class="sh"><span class="n">04</span><h2>Tools</h2></div>
+    <p class="sub">Advanced Excel concepts and data tools for analysis and reporting.</p>
+    <div class="tools">
+      <span class="chip">Advanced Excel</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.contact h2{font:600 clamp(28px,4vw,40px)/1.1 var(--display)}
+.contact p{color:var(--muted);margin:12px 0 0}
+.links{display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border:1px solid var(--line);border-radius:8px;background:var(--bg);text-decoration:none;transition:border-color .2s,transform .2s;word-break:break-all}
+.links a:hover{border-color:var(--accent);transform:translateX(4px)}
+.links small{font:400 12px var(--mono);color:var(--muted);flex:none}
+@media (max-width:760px){.contact{grid-template-columns:1fr;padding:26px}}
+footer{padding:28px 0 40px;color:var(--muted);font:400 13px var(--mono)}
+</style>
+<section class="s" id="contact" style="border-bottom:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Let's talk about operations roles</h2>
+        <p>I am looking for a role in Investment Banking Operations. Send me a message or find me on LinkedIn.</p>
+      </div>
+      <div class="links">
+        <a href="mailto:lenka.dinesh01@gmail.com"><span>lenka.dinesh01@gmail.com</span><small>Email</small></a>
+        <a href="https://www.linkedin.com/in/lenka-dinesh/" target="_blank" rel="noopener"><span>linkedin.com/in/lenka-dinesh</span><small>LinkedIn</small></a>
+        <a href="https://github.com/lenkadinesh" target="_blank" rel="noopener"><span>github.com/lenkadinesh</span><small>GitHub</small></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Lenka Dinesh</div></footer>
+</body>
+</html>
